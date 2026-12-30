@@ -1,9 +1,10 @@
 # Lars Kober Digitale Medien
 
-> Seven tools for personal gifts, games and printables: word art and photo mosaic, treasure hunt, cards, family tree, welcome book, chat book and mystery dinner.
+> Eight tools for personal gifts, games and printables: word art and photo mosaic, cookbook, treasure hunt, cards, family tree, welcome book, chat book and mystery dinner.
 
 ## Tools
 - [NameYourFrame](https://nameyourframe.github.io/): Word art and photo mosaic. Names fill a shape, from a heart to a guitar. Or many photos come together as one large picture. For walls, canvas and shirts. From €5.99.
+- [SaltYourMap](https://nameyourframe.github.io/saltyourmap/): A cookbook from twelve countries. Cook the recipes on screen for free, with meat or vegetarian, for 1 to 24 people. Or turn them into your own book. €9.90.
 - [HideAndQuest](https://nameyourframe.github.io/hideandquest/): Printable treasure hunt. You choose theme, age and hiding places. Puzzles and maps match your home or garden. €9.90.
 - [BlameTheDessert](https://nameyourframe.github.io/blamethedessert/): Printable mystery dinner. The case is set in your own rooms, and even the host does not know who did it. For four to ten people. €14.90.
 - [StayOnPaper](https://nameyourframe.github.io/stayonpaper/): Welcome book for holiday rentals. Wi-Fi code, house rules, emergency numbers and nearby sights. With designs for 172 German holiday regions. €9.90.
