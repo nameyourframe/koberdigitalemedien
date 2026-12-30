@@ -1,0 +1,30 @@
+/* Firmenseite: Wabe aus sieben Angeboten, Auswahl nach Anlass */
+.kober .marke.firma svg{height:46px;width:auto;display:block}
+.kheld{background:var(--gelb);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,4vw,64px);align-items:center;padding:clamp(16px,2.5vw,36px) clamp(16px,4vw,48px) clamp(30px,4vw,60px)}
+.kheld h1{font:400 clamp(1.5rem,2.5vw,2.4rem)/1.15 Dela,sans-serif;margin:18px 0 10px;text-wrap:balance}.kheld .unterzeile{max-width:34em;font-size:1.1rem;line-height:1.45}
+/* Sechseck auf der Spitze: Höhe = Breite × 1,1547. Drei Zellen breit, zweieinhalb Zellen hoch. */
+.wabe{--b:calc((100% - 2 * var(--l)) / 3);--l:10px;position:relative;width:100%;max-width:640px;margin:0 auto;aspect-ratio:1/.985}
+.zelle{position:absolute;width:var(--b);aspect-ratio:1/1.1547;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);background:var(--tinte);color:#fff;text-decoration:none;display:block;transition:transform .25s}
+.zelle img{width:100%;height:100%;object-fit:cover;display:block}.zelle span{position:absolute;left:0;right:0;bottom:24%;background:var(--tinte);color:var(--gelb);font-weight:700;text-align:center;font-size:clamp(.72rem,1.25vw,1.02rem);line-height:1;padding:.55em 0;transition:background .2s,color .2s}
+.z0{left:33.333%;top:33.6%}.z1{left:16.4%;top:0}.z2{left:50.4%;top:0}.z3{right:0;top:33.6%}.z4{left:50.4%;top:67.2%}.z5{left:16.4%;top:67.2%}.z6{left:0;top:33.6%}
+.z0{left:50%;transform:translateX(-50%)}
+.zelle:hover span,.zelle:focus-visible span{background:var(--gelb);color:var(--tinte)}.zelle:focus-visible{outline:none}.zelle:focus-visible::after{content:"";position:absolute;inset:0;border-top:0;box-shadow:inset 0 0 0 6px var(--tinte)}
+.flieger{position:absolute;width:13%;height:auto;left:62%;top:36%;transform:translate(-50%,-50%);transition:left .7s cubic-bezier(.4,.1,.3,1),top .7s cubic-bezier(.3,.6,.3,1);pointer-events:none}
+.angebote{padding:clamp(34px,4.5vw,70px) clamp(16px,4vw,48px)}.angebote h2,.gilt h2,.kwer h2{font:400 clamp(1.4rem,2.2vw,2.1rem)/1.2 Dela,sans-serif}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.chips button{font:700 1rem/1.1 Figtree,sans-serif;min-height:46px;padding:0 18px;border:2px solid var(--tinte);background:#fff;color:var(--tinte);cursor:pointer}.chips button[aria-pressed=true]{background:var(--tinte);color:var(--gelb)}
+.zahl{margin:16px 0 6px;color:var(--grau)}
+.angebote ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(28px,4vw,72px)}.angebote li{display:grid;grid-template-columns:clamp(130px,15vw,210px) minmax(0,1fr);gap:clamp(16px,2vw,30px);align-items:center;padding:24px 0;border-bottom:2px solid var(--tinte)}.angebote li[hidden]{display:none}
+.angebote .bild{display:block;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);background:var(--tinte)}.angebote .bild img{display:block;width:100%;height:auto}.angebote li[id=nyf] .bild{background:var(--tinte);padding:2px}.angebote li[id=nyf] .bild img{clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.angebote h3{font:400 1.35rem/1.15 Dela,sans-serif;overflow-wrap:anywhere}.angebote .was{font-weight:700;margin:6px 0}.angebote li p{line-height:1.45}.fuss2{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-top:14px}.fuss2 b{white-space:nowrap}
+.gilt{background:var(--tinte);color:#fff;padding:clamp(34px,4.5vw,66px) clamp(16px,4vw,48px)}.gilt h2{color:var(--gelb)}.gilt dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px clamp(20px,3vw,48px);margin:24px 0 0}.gilt dt{font-weight:700;font-size:1.1rem;line-height:1.3}.gilt dd{margin:8px 0 0;line-height:1.5;color:#e4e1da}
+.kwer{padding:clamp(34px,4.5vw,66px) clamp(16px,4vw,48px) 0}.kwer p{max-width:44em;font-size:1.1rem;line-height:1.55;margin-top:14px}.kwer .knopf{margin-right:14px}.kwer p span{white-space:nowrap}
+@media(max-width:1000px){.kheld{grid-template-columns:1fr}.wabe{order:-1;max-width:560px}.angebote ul{grid-template-columns:1fr}.gilt dl{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.kober .marke.firma svg{height:34px}.wabe{--l:6px}.zelle span{font-size:clamp(.64rem,3vw,.82rem);letter-spacing:-.01em}.gilt dl{grid-template-columns:1fr}.angebote li{align-items:start;grid-template-columns:112px minmax(0,1fr)}.fuss2 .knopf{padding-left:14px;padding-right:14px}}
+@media(prefers-reduced-motion:reduce){.flieger,.zelle,.zelle span{transition:none}}
+.kheld .slogan{font-size:clamp(1.5rem,2.9vw,2.7rem);line-height:1.22;color:#5e5b57;font-weight:400}.kheld .slogan span{display:block}.kheld .slogan b{font-weight:400;color:var(--tinte)}.kheld .los{margin-top:22px}.kheld .los .knopf{width:auto;min-width:min(100%,340px)}
+.idee .bild{background:var(--gelb);aspect-ratio:1/1.1547;display:grid;place-items:center}.idee .bild img{width:56%}
+.kober .fragen{padding-left:clamp(16px,4vw,48px);padding-right:clamp(16px,4vw,48px)}.kober .fragen h2{font-size:clamp(1.4rem,2.2vw,2.1rem)}
+.gilt dt{text-wrap:balance}
+.angebote h3{line-height:1.2;margin-bottom:4px}
+@media(max-width:1000px){.kheld{gap:30px}}
+@media(max-width:560px){.angebote h3{font-size:clamp(1rem,4.6vw,1.2rem)}}
