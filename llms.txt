@@ -1,14 +1,14 @@
 # Lars Kober Digitale Medien
 
-> Eight tools for personal gifts, games and printables: word art and photo mosaic, cookbook, treasure hunt, cards, family tree, welcome book, chat book and mystery dinner.
+> Eight tools for personal gifts, games and printables: word art and photo mosaic, cookbook, treasure hunt, cards, family tree, welcome book, chat book and mystery game.
 
 ## Tools
 - [NameYourFrame](https://nameyourframe.github.io/): Word art and photo mosaic. Names fill a shape, from a heart to a guitar. Or many photos come together as one large picture. For walls, canvas and shirts. From €5.99.
 - [SaltYourMap](https://nameyourframe.github.io/saltyourmap/): A cookbook from twelve countries. Cook the recipes on screen for free, with meat or vegetarian, for 1 to 24 people. Or turn them into your own book. €9.90.
 - [HideAndQuest](https://nameyourframe.github.io/hideandquest/): Printable treasure hunt. You choose theme, age and hiding places. Puzzles and maps match your home or garden. €9.90.
-- [BlameTheDessert](https://nameyourframe.github.io/blamethedessert/): Printable mystery dinner. The case is set in your own rooms, and even the host does not know who did it. For four to ten people. €14.90.
-- [StayOnPaper](https://nameyourframe.github.io/stayonpaper/): Welcome book for holiday rentals. Wi-Fi code, house rules, emergency numbers and nearby sights. With designs for 172 German holiday regions. €9.90.
-- [BindYourChat](https://nameyourframe.github.io/bindyourchat/): Your chat as a recap and a book. The most frequent words, the longest message, the busiest day. As a short film or a book to leaf through. From €4.99.
+- [BlameTheDessert](https://nameyourframe.github.io/blamethedessert/): Printable mystery game. The case is set in your own rooms, and even the host does not know who did it. For four to ten people. From €10.00.
+- [StayOnPaper](https://nameyourframe.github.io/stayonpaper/): Welcome book for holiday rentals. Wi-Fi code, house rules, emergency numbers and nearby sights. With designs for 172 German holiday regions. From €9.90.
+- [BindYourChat](https://nameyourframe.github.io/bindyourchat/): Your chat as a recap and a book. The most frequent words, the longest message, the busiest day. As a short film or a book to leaf through. From €2.99.
 - [KinOnPaper](https://nameyourframe.github.io/kinonpaper/): Family tree poster. As a fan chart, pedigree or descendant chart. From your genealogy program’s file or typed in by hand. €9.90.
 - [CardYourDay](https://nameyourframe.github.io/cardyourday/): Cards for every occasion. Invitation, thank-you, greeting, seating chart, menu and more. From birth to farewell, all in one style. From €4.90.
 
