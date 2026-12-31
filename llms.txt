@@ -19,3 +19,5 @@ Orders are not open yet. Designing and the preview are free.
 - Deutsch: https://nameyourframe.github.io/koberdigitalemedien/de.html
 - Español: https://nameyourframe.github.io/koberdigitalemedien/es.html
 - Français: https://nameyourframe.github.io/koberdigitalemedien/fr.html
+- Nederlands: https://nameyourframe.github.io/koberdigitalemedien/nl.html
+- Português: https://nameyourframe.github.io/koberdigitalemedien/pt.html
