@@ -8,7 +8,7 @@
 - [BlameTheDessert](https://nameyourframe.github.io/blamethedessert/): Mystery night at home. The case is set in your own rooms. Even the host does not know who did it. From €10.00.
 - [SaltYourMap](https://nameyourframe.github.io/saltyourmap/): International cookbook. Dishes from twelve countries and many regions. Cook on screen or make your own book. €9.90.
 - [StayOnPaper](https://nameyourframe.github.io/stayonpaper/): Welcome book for holiday rentals. Wi-Fi, house rules, emergency numbers and nearby sights in a design to match your region. From €9.90.
-- [Chatgenerator](https://nameyourframe.github.io/chatgenerator/): Your chat year as a video. Your numbers, topics and pictures as a short film or as a book. From €2.99.
+- [ChatToClip](https://nameyourframe.github.io/chattoclip/): Your chat year as a video. Your numbers, topics and pictures as a short film or as a book. From €2.99.
 - [KinOnPaper](https://nameyourframe.github.io/kinonpaper/): Family tree poster. As a fan or a chart. From your genealogy file or typed in by hand. €9.90.
 - [CardYourDay](https://nameyourframe.github.io/cardyourday/): Cards for every occasion. Invitation, thank-you, greeting, seating chart and menu in one style. From €4.90.
 
