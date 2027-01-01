@@ -3,14 +3,14 @@
 > Eight tools for personal gifts, games and printables: word art and photo mosaic, cookbook, treasure hunt, cards, family tree, welcome book, chat book and mystery game.
 
 ## Tools
-- [NameYourFrame](https://nameyourframe.github.io/): Word art and photo mosaic. Names fill a shape, from a heart to a guitar. Or many photos become one large picture. From €5.99.
-- [HideAndQuest](https://nameyourframe.github.io/hideandquest/): Treasure hunt. Puzzles and maps to print, matched to your home or garden. €9.90.
-- [BlameTheDessert](https://nameyourframe.github.io/blamethedessert/): Mystery night at home. The case is set in your own rooms. Even the host does not know who did it. From €10.00.
-- [SaltYourMap](https://nameyourframe.github.io/saltyourmap/): International cookbook. Dishes from twelve countries and many regions. Cook on screen or make your own book. €9.90.
-- [StayOnPaper](https://nameyourframe.github.io/stayonpaper/): Welcome book for holiday rentals. Wi-Fi, house rules, emergency numbers and nearby sights in a design to match your region. From €9.90.
+- [NamesToArt](https://nameyourframe.github.io/): Word art and photo mosaic. Names fill a shape, from a heart to a guitar. Or many photos become one large picture. From €5.99.
+- [HideToFind](https://nameyourframe.github.io/hidetofind/): Treasure hunt. Puzzles and maps to print, matched to your home or garden. €9.90.
+- [MenuToMystery](https://nameyourframe.github.io/menutomystery/): Mystery night at home. The case is set in your own rooms. Even the host does not know who did it. From €10.00.
+- [MapToMenu](https://nameyourframe.github.io/maptomenu/): International cookbook. Dishes from twelve countries and many regions. Cook on screen or make your own book. €9.90.
+- [StayToGuide](https://nameyourframe.github.io/staytoguide/): Welcome book for holiday rentals. Wi-Fi, house rules, emergency numbers and nearby sights in a design to match your region. From €9.90.
 - [ChatToClip](https://nameyourframe.github.io/chattoclip/): Your chat year as a video. Your numbers, topics and pictures as a short film or as a book. From €2.99.
-- [KinOnPaper](https://nameyourframe.github.io/kinonpaper/): Family tree poster. As a fan or a chart. From your genealogy file or typed in by hand. €9.90.
-- [CardYourDay](https://nameyourframe.github.io/cardyourday/): Cards for every occasion. Invitation, thank-you, greeting, seating chart and menu in one style. From €4.90.
+- [FamilyToTree](https://nameyourframe.github.io/familytotree/): Family tree poster. As a fan or a chart. From your genealogy file or typed in by hand. €9.90.
+- [GuestToSeat](https://nameyourframe.github.io/guesttoseat/): Cards for every occasion. Invitation, thank-you, greeting, seating chart and menu in one style. From €4.90.
 
 Orders are not open yet. Designing and the preview are free.
 
